@@ -1,0 +1,13 @@
+{
+  "name": "rhythia-map-converter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Convertitore Rhythia da .rhm a .sspm",
+  "bin": {
+    "rhm-to-sspm": "./convert-rhm-to-sspm.js"
+  },
+  "scripts": {
+    "convert": "node ./convert-rhm-to-sspm.js",
+    "build:exe": "npx pkg ./convert-rhm-to-sspm.js --targets node20-win-x64 --output rhm-to-sspm.exe"
+  }
+}
